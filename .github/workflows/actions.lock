@@ -14,7 +14,7 @@ workflows:
         - 'jdx/mise-action@v5.3.0'
         - 'oke-py/npm-audit-action@v5.5.2'
         - 'rustsec/audit-check@v2.0.0'
-        - 'taiki-e/install-action@v2.90.10'
+        - 'taiki-e/install-action@v2.90.11'
     '.github/workflows/auto-author-assign.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/ci.yml': []
@@ -43,7 +43,7 @@ workflows:
         - 'ctrf-io/github-test-reporter@v1.4.0'
         - 'jdx/mise-action@v5.3.0'
         - 'swatinem/rust-cache@v2.9.3'
-        - 'taiki-e/install-action@v2.90.10'
+        - 'taiki-e/install-action@v2.90.11'
         - 'voidzero-dev/setup-vp@v1.22.0'
 dependencies:
     'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9':
@@ -137,9 +137,9 @@ dependencies:
         commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
         owner_id: 580492
         repo_id: 298565987
-    'taiki-e/install-action@v2.90.10':
-        ref: 'v2.90.10'
-        commit: 'sha1-893d6ee8d714b6c7dfe2bcd94e5759e9a7958a7e'
+    'taiki-e/install-action@v2.90.11':
+        ref: 'v2.90.11'
+        commit: 'sha1-073e1fd0bc889c9aee68dbaaa927cde1b5653a83'
         owner_id: 43724913
         repo_id: 442947557
     'tauri-apps/tauri-action@v1.0.0':
