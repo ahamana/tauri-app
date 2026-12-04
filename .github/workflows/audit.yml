@@ -39,7 +39,7 @@ jobs:
           --min-release-age=3
 
       - name: Run npm audit
-        uses: oke-py/npm-audit-action@v5.5.2
+        uses: oke-py/npm-audit-action@v5.5.3
         with:
           github_token: ${{ github.token }}
           dedupe_comments: true
