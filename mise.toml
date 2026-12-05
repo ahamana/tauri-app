@@ -16,6 +16,7 @@ jactionlint = "latest"
 lychee = "latest"
 rust = { version = "latest", components = "clippy" }
 shellcheck = "latest"
+shfmt = "latest"
 tombi = "latest"
 vite-plus = "latest"
 zizmor = "latest"
