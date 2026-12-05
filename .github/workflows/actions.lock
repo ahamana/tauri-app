@@ -12,7 +12,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-node@v7.1.0'
         - 'jdx/mise-action@v5.5.0'
-        - 'oke-py/npm-audit-action@v5.5.3'
+        - 'oke-py/npm-audit-action@v5.5.4'
         - 'rustsec/audit-check@v2.0.0'
         - 'taiki-e/install-action@v2.90.12'
     '.github/workflows/auto-author-assign.yml':
@@ -122,9 +122,9 @@ dependencies:
             - 'actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9'
             - 'actions/github-script@ed597411d8f924073f98dfc5c65a23a2325f34cd'
             - 'actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444'
-    'oke-py/npm-audit-action@v5.5.3':
-        ref: 'v5.5.3'
-        commit: 'sha1-cb4a3d51ffd21b582adb06321c00f274227c121e'
+    'oke-py/npm-audit-action@v5.5.4':
+        ref: 'v5.5.4'
+        commit: 'sha1-7cd06d0f36aac27d6de7fda6a3f70d40b21eedc4'
         owner_id: 4710215
         repo_id: 226648678
     'rustsec/audit-check@v2.0.0':
