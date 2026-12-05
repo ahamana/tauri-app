@@ -65,7 +65,7 @@ jobs:
           add_shims_to_path: false
 
       - name: Install cargo-audit
-        uses: taiki-e/install-action@v2.90.11
+        uses: taiki-e/install-action@v2.90.12
         with:
           tool: cargo-audit
 
