@@ -15,7 +15,7 @@ name = "tauri_app_lib"
 
 [dependencies]
 serde = { version = "1.0.229", features = ["derive"] }
-serde_json = "1.0.156"
+serde_json = "1.0.157"
 tauri = { version = "2.13.0", features = [] }
 tauri-plugin-dialog = "2.9.0"
 tauri-plugin-log = "2.10.2"
