@@ -9,6 +9,8 @@ zshrc = true
 vite-plus = "https://github.com/markmals/mise-vite-plus"
 
 [tools]
+cargo-audit = "latest"
+cargo-nextest = "latest"
 claude = "latest"
 gh-actions-lock = "latest"
 ghalint = "latest"
