@@ -59,7 +59,7 @@ jobs:
       - *checkout
 
       - name: Set up Rust and cargo-audit
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.1
         with:
           install_args: >-
             rust
