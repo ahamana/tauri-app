@@ -9,13 +9,13 @@ zshrc = true
 vite-plus = "https://github.com/markmals/mise-vite-plus"
 
 [tools]
+arbitre = "latest"
 cargo-audit = "latest"
 cargo-nextest = "latest"
 claude = "latest"
 gh-actions-lock = "latest"
 ghalint = "latest"
 github-cli = "latest"
-jactionlint = "latest"
 lychee = "latest"
 rust = { version = "latest", components = "clippy" }
 shellcheck = "latest"
