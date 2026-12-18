@@ -31,7 +31,7 @@
     "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.3.0",
     "knip": "^6.56.0",
-    "lefthook": "^2.3.2",
+    "lefthook": "^2.3.3",
     "markdownlint-cli2": "^0.24.2",
     "oxlint-tailwindcss": "^1.17.3",
     "react-doctor": "^0.9.23",
