@@ -35,7 +35,7 @@ jobs:
 
       - parallel:
           - name: Set up Vite+ and install dependencies
-            uses: voidzero-dev/setup-vp@v1.23.0
+            uses: voidzero-dev/setup-vp@v1.23.1
 
           - name: Set up Rust
             uses: jdx/mise-action@v5.6.1
