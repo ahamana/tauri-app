@@ -8,6 +8,16 @@ import viteLogo from "@/assets/vite.svg";
 
 import "@/App.css";
 
+/**
+ * Renders a logo image that links to `href`.
+ *
+ * @param props - The component's props.
+ * @param props.alt - Alternative text for the image.
+ * @param props.className - Classes merged into the image's default classes.
+ * @param props.href - URL the logo links to.
+ * @param props.src - URL of the image.
+ * @returns The image wrapped in a link.
+ */
 function Logo({
   alt,
   className,
@@ -30,10 +40,18 @@ function Logo({
   );
 }
 
+/**
+ * Renders the Vite, Tauri, and React logos and a form that greets the entered name.
+ *
+ * @returns The `main` element of the page.
+ */
 function App() {
   const [greetMsg, setGreetMsg] = useState("");
   const nameRef = useRef("");
 
+  /**
+   * Passes the entered name to the Rust `greet` command and shows the returned message.
+   */
   async function greet() {
     // Learn more about Tauri commands at https://tauri.app/develop/calling-rust/
     setGreetMsg(await invoke("greet", { name: nameRef.current }));

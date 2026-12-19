@@ -10,6 +10,11 @@ vi.mock("@tauri-apps/plugin-dialog");
 vi.mock("@tauri-apps/plugin-process");
 vi.mock("@tauri-apps/plugin-updater");
 
+/**
+ * Creates a mock `Update` with only the members `checkUpdate` uses.
+ *
+ * @returns The mock to resolve `check()` with.
+ */
 function mockUpdate() {
   return {
     version: "1.2.3",

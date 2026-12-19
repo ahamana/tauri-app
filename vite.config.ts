@@ -18,7 +18,7 @@ export default defineConfig({
       typeAware: true,
       typeCheck: true,
     },
-    plugins: ["import", "jsx-a11y", "oxc", "react", "typescript", "unicorn", "vitest"],
+    plugins: ["import", "jsdoc", "jsx-a11y", "oxc", "react", "typescript", "unicorn", "vitest"],
     extends: [oxlintTailwindcss()],
     settings: {
       tailwindcss: {
