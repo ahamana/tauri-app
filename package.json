@@ -33,7 +33,7 @@
     "knip": "^6.56.2",
     "lefthook": "^2.3.3",
     "markdownlint-cli2": "^0.24.2",
-    "oxlint-tailwindcss": "^1.17.3",
+    "oxlint-tailwindcss": "^1.17.4",
     "react-doctor": "^0.9.23",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
