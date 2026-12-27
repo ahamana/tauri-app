@@ -8,7 +8,7 @@ permissions: {}
 jobs:
   vite-plus:
     name: Vite+
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
       contents: read
