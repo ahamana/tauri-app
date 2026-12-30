@@ -24,7 +24,6 @@ jobs:
       matrix:
         platform:
           - macos-latest
-          - macos-26-intel
           - windows-latest
 
     steps:
@@ -40,7 +39,9 @@ jobs:
           - name: Set up Rust
             uses: jdx/mise-action@v5.7.1
             with:
-              install_args: rust
+              install_args: >-
+                rust
+                mr-boxington
               add_shims_to_path: false
               cache: false
 

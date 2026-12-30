@@ -64,6 +64,7 @@ jobs:
           install_args: >-
             rust
             cargo-audit
+            mr-boxington
           add_shims_to_path: false
 
       - name: Run cargo audit

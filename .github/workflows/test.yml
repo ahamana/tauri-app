@@ -74,6 +74,7 @@ jobs:
           install_args: >-
             rust
             cargo-nextest
+            mr-boxington
           add_shims_to_path: false
 
       - name: Cache Rust dependencies

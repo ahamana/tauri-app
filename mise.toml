@@ -17,7 +17,8 @@ gh-actions-lock = "latest"
 ghalint = "latest"
 github-cli = "latest"
 lychee = "latest"
-rust = { version = "latest", components = "clippy" }
+mr-boxington = "latest"
+rust = { version = "latest", components = "clippy", mr_boxington = true }
 shellcheck = "latest"
 shfmt = "latest"
 tombi = "latest"
