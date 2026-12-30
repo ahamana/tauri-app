@@ -65,7 +65,7 @@ export default defineConfig({
     },
     environment: "jsdom",
     mockReset: true,
-    setupFiles: ["./src/__tests__/vitest.setup.ts"],
+    setupFiles: "./src/__tests__/vitest.setup.ts",
   },
 
   // Vite options tailored for Tauri development and only applied in `tauri dev` or `tauri build`
