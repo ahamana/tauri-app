@@ -15,6 +15,7 @@ export default defineConfig({
   // Oxlint configuration
   lint: {
     options: {
+      reportUnusedDisableDirectives: "error",
       typeAware: true,
       typeCheck: true,
     },
@@ -42,7 +43,7 @@ export default defineConfig({
 
   // Oxfmt configuration
   fmt: {
-    sortImports: {},
+    sortImports: true,
     sortPackageJson: {
       sortScripts: true,
     },
