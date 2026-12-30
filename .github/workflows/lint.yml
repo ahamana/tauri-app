@@ -65,11 +65,11 @@ jobs:
           working-directory: src-tauri
 
       - name: Run Clippy
-        uses: auguwu/clippy-action@1.5.0
-        with:
-          token: ${{ github.token }}
-          working-directory: src-tauri
-          args: -D warnings
+        shell: bash
+        env:
+          CARGO_BUILD_WARNINGS: deny
+        working-directory: src-tauri
+        run: cargo clippy
 
   markdownlint:
     name: markdownlint
