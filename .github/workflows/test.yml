@@ -56,9 +56,6 @@ jobs:
       contents: read
     env:
       CARGO_TERM_COLOR: always
-    defaults:
-      run:
-        working-directory: src-tauri
 
     steps:
       - *checkout
@@ -80,12 +77,15 @@ jobs:
           add_shims_to_path: false
 
       - name: Cache Rust dependencies
-        uses: Swatinem/rust-cache@v2.9.3
+        uses: jdx/mr-boxington-action@v1.10.2
         with:
-          workspaces: src-tauri
+          cache-generation: ${{ github.job }}
+          save-on-pull-request: true
+          working-directory: src-tauri
 
       - name: Run tests
         shell: bash
+        working-directory: src-tauri
         run: cargo nextest run --profile ci
 
       - name: Publish test report
