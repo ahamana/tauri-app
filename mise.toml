@@ -24,3 +24,6 @@ shfmt = "latest"
 tombi = "latest"
 vite-plus = "latest"
 zizmor = "latest"
+
+[upgrade_prs.groups.tools]
+tools = ["*"]
