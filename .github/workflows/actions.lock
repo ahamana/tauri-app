@@ -14,7 +14,6 @@ workflows:
         - 'actions/setup-node@v7.2.0'
         - 'jdx/mise-action@v5.7.1'
         - 'oke-py/npm-audit-action@v5.5.4'
-        - 'rustsec/audit-check@v2.0.0'
     '.github/workflows/auto-author-assign.yml':
         - 'toshimaru/auto-author-assign@v3.1.1'
     '.github/workflows/ci.yml': []
@@ -145,11 +144,6 @@ dependencies:
         commit: 'sha1-7cd06d0f36aac27d6de7fda6a3f70d40b21eedc4'
         owner_id: 4710215
         repo_id: 226648678
-    'rustsec/audit-check@v2.0.0':
-        ref: 'v2.0.0'
-        commit: 'sha1-69366f33c96575abad1ee0dba8212993eecbe998'
-        owner_id: 25397242
-        repo_id: 523199201
     'tauri-apps/tauri-action@v1.0.1':
         ref: 'v1.0.1'
         commit: 'sha1-2bdb93444bec41549fade7826d20ae1631b599eb'

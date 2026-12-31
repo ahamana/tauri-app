@@ -51,9 +51,9 @@ jobs:
     runs-on: ubuntu-slim
     timeout-minutes: 15
     permissions:
-      checks: write
       contents: read
-      issues: write
+    env:
+      CARGO_TERM_COLOR: always
 
     steps:
       - *checkout
@@ -68,7 +68,6 @@ jobs:
           add_shims_to_path: false
 
       - name: Run cargo audit
-        uses: rustsec/audit-check@v2.0.0
-        with:
-          token: ${{ github.token }}
-          working-directory: src-tauri
+        shell: bash
+        working-directory: src-tauri
+        run: cargo audit
