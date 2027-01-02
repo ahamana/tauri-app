@@ -18,6 +18,7 @@ ghalint = "latest"
 github-cli = "latest"
 lychee = "latest"
 mr-boxington = "latest"
+ripgrep = "latest"
 rust = { version = "stable", mr_boxington = true }
 shellcheck = "latest"
 shfmt = "latest"
